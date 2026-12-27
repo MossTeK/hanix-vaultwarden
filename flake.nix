@@ -15,6 +15,9 @@
         schemaVersion = 1;
         appId = "hanix.vaultwarden";
         instanceId = "vaultwarden";
+        title = "Vaultwarden";
+        description = "Personal password vault and Bitwarden-compatible client service.";
+        sourceRevision = if self ? rev then self.rev else if self ? dirtyRev then self.dirtyRev else "uncommitted";
         version = package.version;
         systems = [ system ];
         capabilities = { web = true; sso = false; storage = true; vip = true; };
