@@ -1,0 +1,16 @@
+{
+  "appIcons": [
+    {
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/vaultwarden.svg",
+      "upstream": "https://github.com/dani-garcia/vaultwarden/blob/44e9e1a58ed37bf4b352bb499fd3e97adcd3b26b/resources/vaultwarden-icon.svg",
+      "blob_sha": "94a2f1a157709f7e810e0487861ae910798ec528",
+      "license": {
+        "type": "Not specified in source metadata; check upstream"
+      },
+      "brand_guidelines": null,
+      "modification": "SVG path retained; root fill set to brand color or contrast-neutral fill."
+    }
+  ]
+}
